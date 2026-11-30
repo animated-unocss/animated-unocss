@@ -28,7 +28,7 @@
     "pnpm": "^12.23.0",
     "typescript": "^5.9.3",
     "unocss": "^66.13.0",
-    "unplugin-vue-components": "^0.28.0",
+    "unplugin-vue-components": "^32.1.0",
     "vitepress": "1.6.4",
     "workbox-window": "^7.4.1"
   }
