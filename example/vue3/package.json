@@ -10,13 +10,13 @@
   },
   "dependencies": {
     "animated-unocss": "workspace:*",
-    "unocss": "^66.13.0",
-    "vue": "^3.5.46"
+    "unocss": "^66.14.0",
+    "vue": "^3.5.47"
   },
   "devDependencies": {
-    "@unocss/preset-attributify": "^66.13.0",
-    "@unocss/reset": "^66.13.0",
-    "@vitejs/plugin-vue": "^6.0.11",
+    "@unocss/preset-attributify": "^66.14.0",
+    "@unocss/reset": "^66.14.0",
+    "@vitejs/plugin-vue": "^6.1.1",
     "animate.css": "4.1.1",
     "typescript": "^5.9.3",
     "vite": "^8.4.1",

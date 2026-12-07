@@ -13,21 +13,21 @@
   },
   "dependencies": {
     "animated-unocss": "workspace:*",
-    "vue": "^3.5.46"
+    "vue": "^3.5.47"
   },
   "devDependencies": {
     "@iconify-json/carbon": "^1.2.30",
-    "@unocss/reset": "^66.13.0",
-    "@vitejs/plugin-vue": "^6.0.11",
+    "@unocss/reset": "^66.14.0",
+    "@vitejs/plugin-vue": "^6.1.1",
     "@vueuse/core": "^15.1.0",
     "animate.css": "4.1.1",
     "esno": "^4.8.0",
     "fast-glob": "^3.3.3",
     "https-localhost": "^4.7.2",
     "jiti": "^2.7.0",
-    "pnpm": "^12.23.0",
+    "pnpm": "^12.26.0",
     "typescript": "^5.9.3",
-    "unocss": "^66.13.0",
+    "unocss": "^66.14.0",
     "unplugin-vue-components": "^32.1.0",
     "vitepress": "1.6.4",
     "workbox-window": "^7.4.1"
